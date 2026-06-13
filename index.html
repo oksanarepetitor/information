@@ -1,0 +1,1788 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="ru">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Оксана Петровская | Языковой Коучинг</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Caveat:wght@400;700&family=Manrope:wght@400;500;700;800&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-bright": "#fef8f3",
+                        "surface-container-highest": "#e7e1dd",
+                        "on-surface-variant": "#484740",
+                        "on-secondary-fixed-variant": "#0a513e",
+                        "outline-variant": "#c9c6bd",
+                        "outline": "#78776f",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#32302d",
+                        "tertiary-fixed": "#ffe16d",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#c9c7bc",
+                        "secondary-fixed-dim": "#94d3bb",
+                        "on-secondary-container": "#316f5b",
+                        "tertiary-container": "#fff1c6",
+                        "on-tertiary-fixed-variant": "#544600",
+                        "on-primary-container": "#6f6e65",
+                        "primary": "#5f5f56",
+                        "inverse-primary": "#c9c7bc",
+                        "on-surface": "#1d1b19",
+                        "primary-container": "#f4f1e6",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "inverse-on-surface": "#f6f0eb",
+                        "on-secondary-fixed": "#002117",
+                        "surface-dim": "#ded9d4",
+                        "surface-container-low": "#f8f3ed",
+                        "surface": "#fef8f3",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e7e1dd",
+                        "secondary": "#2b6955",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#221b00",
+                        "surface-tint": "#5f5f56",
+                        "primary-fixed": "#e5e2d8",
+                        "secondary-fixed": "#b0f0d7",
+                        "surface-container-high": "#ede7e2",
+                        "on-primary-fixed-variant": "#48473f",
+                        "secondary-container": "#b0f0d7",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1d1b19",
+                        "tertiary": "#705d00",
+                        "on-tertiary-container": "#816c00",
+                        "background": "#fef8f3"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "margin-desktop": "64px",
+                        "stack-overlap": "-12px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "unit": "4px"
+                    },
+                    fontFamily: {
+                        "headline-lg": ["Bricolage Grotesque", "sans-serif"],
+                        "body-md": ["Manrope", "sans-serif"],
+                        "label-caps": ["Manrope", "sans-serif"],
+                        "display-lg": ["Bricolage Grotesque", "sans-serif"],
+                        "headline-lg-mobile": ["Bricolage Grotesque", "sans-serif"],
+                        "annotation-sm": ["Bricolage Grotesque", "sans-serif"],
+                        "handwriting": ["Caveat", "cursive"]
+                    },
+                    fontSize: {
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "fontWeight": "700"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "annotation-sm": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .paper-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+        }
+        .washi-tape {
+            background: rgba(233, 196, 0, 0.4);
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+        .polaroid-frame {
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.1);
+        }
+        @keyframes polaroid-float {
+            0%, 100% { transform: translateY(0px) rotate(12deg); }
+            50%       { transform: translateY(-12px) rotate(12deg); }
+        }
+        .polaroid-float {
+            animation: polaroid-float 3.5s ease-in-out infinite;
+        }
+        .polaroid-float:hover {
+            animation: none;
+            transform: rotate(0deg) !important;
+        }
+        .scribble-underline {
+            background-image: linear-gradient(120deg, transparent 0%, #ffe16d 0%, #ffe16d 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 0.3em;
+            background-position: 0 88%;
+        }
+        .deckled-edge {
+            clip-path: polygon(0 0, 100% 0, 100% 95%, 98% 97%, 95% 94%, 92% 98%, 88% 95%, 85% 99%, 80% 94%, 75% 97%, 70% 93%, 65% 98%, 60% 94%, 55% 97%, 50% 92%, 45% 98%, 40% 94%, 35% 97%, 30% 93%, 25% 99%, 20% 94%, 15% 98%, 10% 93%, 5% 97%, 0 94%);
+        }
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .preserve-3d {
+            transform-style: preserve-3d;
+        }
+        .backface-hidden {
+            backface-visibility: hidden;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        .flipped {
+            transform: rotateY(180deg);
+        }
+        body {
+            min-height: 100dvh;
+        }
+        * {
+            word-break: break-word;
+            -webkit-tap-highlight-color: transparent;
+        }
+        button, a {
+            min-height: 44px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        @media (max-width: 480px) {
+            .deckled-edge {
+                clip-path: none;
+                border-radius: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface paper-texture overflow-x-hidden selection:bg-tertiary-fixed transition-colors duration-300">
+
+<!-- TopAppBar -->
+<header class="bg-surface-bright dark:bg-inverse-surface border-b-2 border-outline-variant shadow-[4px_4px_0px_rgba(0,0,0,0.1)] docked full-width top-0 sticky z-50 flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 transition-colors duration-300">
+    <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary" data-icon="language">language</span>
+        <h1 class="font-headline-lg text-headline-lg-mobile uppercase text-tertiary dark:text-tertiary-fixed border-2 border-dashed border-tertiary p-1 rotate-[-2deg] tracking-tight">ОКСАНА ПЕТРОВСКАЯ</h1>
+    </div>
+    <nav class="hidden md:flex gap-8 items-center">
+        <a class="text-on-surface-variant dark:text-inverse-on-surface font-medium hover:text-secondary hover:translate-y-[1px] transition-transform" href="#services">Услуги</a>
+        <a class="text-on-surface-variant dark:text-inverse-on-surface font-medium hover:text-secondary hover:translate-y-[1px] transition-transform" href="#education">Образование</a>
+        <a class="text-on-surface-variant dark:text-inverse-on-surface font-medium hover:text-secondary hover:translate-y-[1px] transition-transform" href="#testimonials">Отзывы</a>
+        <a class="text-on-surface-variant dark:text-inverse-on-surface font-medium hover:text-secondary hover:translate-y-[1px] transition-transform" href="#quiz">Тест по английскому</a>
+        
+
+        <button onclick="openConsultationModal()" class="bg-tertiary-fixed text-on-tertiary-fixed font-bold px-6 py-2 border-2 border-primary rotate-[1deg] hover:rotate-0 hover:translate-y-[2px] transition-all">КОНСУЛЬТАЦИЯ</button>
+    </nav>
+    <div class="flex items-center gap-4 md:hidden">
+        <button id="mobile-menu-btn" class="text-secondary">
+            <span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer" class="fixed inset-0 bg-black/50 z-50 transform translate-x-full transition-transform duration-300 md:hidden flex justify-end">
+    <div class="w-80 bg-surface-bright dark:bg-inverse-surface h-full p-8 border-l-4 border-dashed border-outline flex flex-col justify-between paper-texture">
+        <div>
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="font-headline-lg text-lg uppercase tracking-wider text-secondary">Индекс Журнала</h2>
+                <button id="close-drawer-btn" class="text-primary hover:rotate-90 transition-transform">
+                    <span class="material-symbols-outlined text-3xl">close</span>
+                </button>
+            </div>
+            <nav class="flex flex-col gap-6 text-xl">
+                <a class="drawer-link font-medium hover:text-secondary flex items-center gap-3 border-b border-dashed border-outline-variant pb-2" href="#services">
+                    <span class="material-symbols-outlined">explore</span> Услуги
+                </a>
+                <a class="drawer-link font-medium hover:text-secondary flex items-center gap-3 border-b border-dashed border-outline-variant pb-2" href="#education">
+                    <span class="material-symbols-outlined">school</span> Образование
+                </a>
+                <a class="drawer-link font-medium hover:text-secondary flex items-center gap-3 border-b border-dashed border-outline-variant pb-2" href="#testimonials">
+                    <span class="material-symbols-outlined">mail</span> Отзывы
+                </a>
+                <a class="drawer-link font-medium hover:text-secondary flex items-center gap-3 border-b border-dashed border-outline-variant pb-2" href="#quiz">
+                    <span class="material-symbols-outlined">assignment</span> Тест по английскому
+                </a>
+            </nav>
+        </div>
+        <div class="text-center">
+            <button onclick="openConsultationModal()" class="inline-block w-full bg-tertiary-fixed text-on-tertiary-fixed font-bold py-4 border-2 border-primary rotate-[1deg] hover:rotate-0 transition-all drawer-link">
+                ПОЛУЧИТЬ ПОСАДОЧНЫЙ
+            </button>
+            <p class="font-annotation-sm text-xs mt-4 text-on-surface-variant">Готовы к взлету?</p>
+        </div>
+    </div>
+</div>
+
+<main>
+    <!-- Hero Section -->
+    <section class="relative flex flex-col items-center justify-center pt-20 pb-12 md:pt-24 md:pb-32 md:min-h-[795px] px-4 md:px-margin-mobile overflow-hidden">
+        <!-- Map Background Overlay -->
+        <div class="absolute inset-0 z-0 opacity-10 pointer-events-none scale-110" data-location="world_map" style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg'); background-size: cover; background-position: center;">
+        </div>
+        <div class="relative z-10 max-w-6xl w-full grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            <div class="space-y-5 md:space-y-8">
+                <div class="inline-block bg-secondary text-on-secondary px-3 py-1 rotate-[-3deg] font-annotation-sm text-annotation-sm shadow-md text-xs md:text-sm">
+                    Английский коучинг для путешественников
+                </div>
+                <h2 class="font-display-lg text-[2rem] sm:text-4xl md:text-display-lg leading-tight dark:text-inverse-on-surface">
+                    Ваш <span class="scribble-underline">билет</span> в англоязычный мир
+                </h2>
+                <p class="text-base sm:text-lg md:text-2xl text-on-surface-variant dark:text-outline-variant max-w-lg font-annotation-sm">
+                    Язык — это не свод сухих правил. Это свобода вашего передвижения. Исследуйте мир без барьеров.
+                </p>
+                <div class="pt-2 md:pt-4 flex flex-wrap gap-3 md:gap-4 items-center">
+                    <button id="cta-button" onclick="openConsultationModal()" class="bg-tertiary-fixed text-on-tertiary-fixed px-5 py-3 md:px-8 md:py-4 border-b-4 border-r-4 border-primary font-headline-lg text-sm sm:text-base md:text-xl hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-none transition-all active:scale-95">
+                        Записаться на консультацию →
+                    </button>
+                    <button onclick="document.getElementById('about-modal').classList.remove('hidden')" class="bg-white dark:bg-surface-bright border-2 border-dashed border-secondary text-secondary font-headline-lg text-sm sm:text-base md:text-xl px-5 py-3 md:px-6 md:py-4 shadow-md hover:bg-secondary hover:text-white transition-all duration-300 polaroid-frame">
+                        Обо мне
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Collage Area -->
+            <div class="relative h-[360px] sm:h-[430px] md:h-[500px] lg:h-[600px] w-full">
+                <!-- Polaroid 1 -->
+            <div class="absolute top-0 right-0 w-44 sm:w-56 md:w-64 lg:w-80 p-3 md:p-4 bg-white dark:bg-surface-bright polaroid-frame rotate-[5deg] z-20 group transition-transform hover:rotate-0">
+                <img alt="Оксана в Лондоне" class="w-full h-auto object-cover transition-all duration-500" src="1.png" onerror="this.src='https://placehold.co/400x400?text=Загрузите+1.png'"/>
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-16 h-8 washi-tape rotate-[-2deg]"></div>
+            </div>
+            <!-- Polaroid 2 -->
+                <div class="absolute bottom-24 sm:bottom-32 md:bottom-40 left-2 sm:left-6 md:left-10 w-36 sm:w-48 md:w-56 lg:w-72 p-3 md:p-4 bg-white dark:bg-surface-bright polaroid-frame rotate-[-8deg] z-30 group transition-transform hover:rotate-0">
+                    <img alt="Благовещенск — мой город" class="w-full aspect-[3/4] object-cover transition-all duration-500" src="2.png" onerror="this.src='https://placehold.co/400x400?text=Загрузите+2.png'"/>
+                    <p class="font-annotation-sm text-center pt-2 md:pt-4 text-[11px] md:text-sm text-on-surface-variant dark:text-on-surface">Благовещенск — мой город 🐕</p>
+                </div>
+
+                <!-- Polaroid 3 -->
+                <div class="absolute bottom-[5%] right-2 sm:right-4 w-36 sm:w-40 md:w-48 lg:w-56 p-3 md:p-4 bg-white dark:bg-surface-bright polaroid-frame rotate-[-6deg] z-30 group transition-transform hover:rotate-0">
+                    <img alt="Фото" class="w-full aspect-[3/4] object-cover transition-all duration-500" src="3.png" onerror="this.src='https://placehold.co/400x400?text=Загрузите+3.png'"/>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Services -->
+    <section class="py-12 md:py-24 bg-surface-container-low dark:bg-inverse-surface relative overflow-hidden transition-colors" id="services">
+        <div class="absolute top-0 right-0 p-12 opacity-5 pointer-events-none">
+            <span class="material-symbols-outlined text-9xl text-primary" data-icon="public">public</span>
+        </div>
+        <div class="max-w-7xl mx-auto px-margin-mobile">
+            <div class="mb-12 text-center">
+                <span class="font-annotation-sm text-secondary uppercase tracking-widest">Каталог программ</span>
+                <h3 class="font-headline-lg text-3xl md:text-headline-lg mt-4 dark:text-inverse-on-surface">Мои языковые услуги</h3>
+                <p class="font-annotation-sm text-on-surface-variant dark:text-outline-variant mt-2 max-w-xl mx-auto">
+                    Выберите нужное направление, чтобы детально изучить программы и запросы, с которыми мы работаем.
+                </p>
+            </div>
+
+            <!-- Interactive Tab Folder System -->
+            <div class="bg-surface-bright dark:bg-surface-container border-2 border-outline-variant shadow-[6px_6px_0px_rgba(0,0,0,0.1)] rounded-xl overflow-hidden">
+                <!-- Tabs Bar -->
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 border-b-2 border-outline-variant divide-x-2 divide-y-2 lg:divide-y-0 divide-outline-variant font-headline-lg text-sm md:text-base text-center bg-surface-container-high dark:bg-inverse-surface">
+                    <button onclick="switchServiceTab(1)" id="srv-tab-1" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1 active-tab">
+                        <span class="material-symbols-outlined text-secondary">school</span>
+                        <span>ОГЭ / ЕГЭ</span>
+                    </button>
+                    <button onclick="switchServiceTab(2)" id="srv-tab-2" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1">
+                        <span class="material-symbols-outlined text-secondary">flight</span>
+                        <span>Для путешествий</span>
+                    </button>
+                    <button onclick="switchServiceTab(3)" id="srv-tab-3" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1">
+                        <span class="material-symbols-outlined text-secondary">explore</span>
+                        <span>Для переезда</span>
+                    </button>
+                    <button onclick="switchServiceTab(4)" id="srv-tab-4" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1">
+                        <span class="material-symbols-outlined text-secondary">chat</span>
+                        <span>Для коммуникаций</span>
+                    </button>
+                    <button onclick="switchServiceTab(5)" id="srv-tab-5" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1">
+                        <span class="material-symbols-outlined text-secondary">work</span>
+                        <span>Работа и карьера</span>
+                    </button>
+                    <button onclick="switchServiceTab(6)" id="srv-tab-6" class="srv-tab py-4 px-2 hover:bg-surface-bright dark:hover:bg-surface transition-colors focus:outline-none flex flex-col items-center justify-center gap-1">
+                        <span class="material-symbols-outlined text-secondary">forum</span>
+                        <span>Для взрослых</span>
+                    </button>
+                </div>
+
+                <!-- Tab Contents Container -->
+                <div class="p-6 md:p-12 relative min-h-[500px]">
+                    
+                    <!-- 1. OGE / EGE -->
+                    <div id="srv-content-1" class="srv-content space-y-8 animate-fade-in">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Подготовка к ОГЭ / ЕГЭ</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Высокий балл без зубрёжки — английский, который реально работает на экзамене»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <!-- Short Term -->
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Интенсив перед экзаменом (1–3 месяца)</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Прокачка Speaking и Writing</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Разбор типовых ошибок ОГЭ/ЕГЭ</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Экспресс-курс по грамматике</li>
+                                </ul>
+                            </div>
+                            <!-- Long Term -->
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Подготовка с нуля до высокого балла</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Годовая система подготовки</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Индивидуальный план под цель: 70+, 85+, 90+</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Полное сопровождение с домашними заданиями и пробниками</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Client Requests -->
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[-1deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Боюсь устной части»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[2deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Нужен высокий балл для поступления»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[-2deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Не понимаю грамматику»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[1deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Не могу говорить на английском»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. TRAVEL -->
+                    <div id="srv-content-2" class="srv-content space-y-8 animate-fade-in hidden">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Английский для путешествий</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Путешествуйте уверенно — говорите по-английски в любой стране»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский перед отпуском</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Разговорный минимум за 4–6 недель</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Аэропорт, отель, кафе, экскурсии</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Survival English для туристов</li>
+                                </ul>
+                            </div>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Свободное общение в поездках</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Разговорный английский для путешественников</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский + культура общения за границей</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Постановка уверенной речи</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[-2deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Стесняюсь говорить»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[1deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Не понимаю иностранцев»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[-1deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Хочу путешествовать без переводчика»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[2deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Нужен английский для самостоятельных поездок»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. RELOCATION -->
+                    <div id="srv-content-3" class="srv-content space-y-8 animate-fade-in hidden">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Английский для переезда</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Переезжайте без страха — английский для реальной жизни за границей»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для адаптации</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Бытовой разговорный английский</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Документы, аренда жилья, магазины, медицина</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Подготовка к интервью и общению</li>
+                                </ul>
+                            </div>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Полная языковая адаптация</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для жизни и работы за границей</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Постепенный выход на уверенный разговорный уровень</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Система “с нуля до свободного общения”</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[1deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Переезжаю в другую страну»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[-2deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Боюсь не понимать людей»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[2deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Нужен язык для жизни»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[-1deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Хочу чувствовать себя уверенно за границей»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. COMMUNICATION -->
+                    <div id="srv-content-4" class="srv-content space-y-8 animate-fade-in hidden">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Английский для коммуникаций</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Говорите о чувствах без переводчика — английский для настоящего общения»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для знакомств и общения</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Переписки и видеозвонки</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Живой разговорный английский</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Понимание сленга и живой речи</li>
+                                </ul>
+                            </div>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Уверенное общение с иностранцем</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для международных отношений</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Разговорная практика и постановка речи</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Язык для переезда и семьи</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[-1deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Познакомилась с иностранцем»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[2deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Хочу свободно общаться»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[-2deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Неловко говорить»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[1deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Не хватает словарного запаса»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. CAREER -->
+                    <div id="srv-content-5" class="srv-content space-y-8 animate-fade-in hidden">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Английский для работы и карьеры</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Английский, который помогает зарабатывать больше»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Подготовка к собеседованию</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Деловая переписка</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для звонков и встреч</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Экспресс-курс для работы</li>
+                                </ul>
+                            </div>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Business English</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для международной карьеры</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Развитие уверенной речи</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Профессиональный словарь по сфере клиента</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[1deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Нужен английский для работы»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[-2deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Хочу пройти собеседование»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[2deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Боюсь говорить с иностранцами»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[-1deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Нужно повысить уровень для карьеры»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. ADULTS -->
+                    <div id="srv-content-6" class="srv-content space-y-8 animate-fade-in hidden">
+                        <div class="border-l-4 border-secondary pl-4 py-2">
+                            <span class="text-xs uppercase tracking-widest font-bold text-secondary">Направление подготовки</span>
+                            <h4 class="font-headline-lg text-2xl md:text-3xl text-on-surface dark:text-inverse-on-surface mt-1">Разговорный английский для взрослых</h4>
+                            <p class="font-handwriting text-2xl md:text-3xl text-secondary dark:text-secondary-fixed-dim mt-2 leading-tight">
+                                «Начните говорить по-английски уже с первых занятий»
+                            </p>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-4">
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-tertiary">
+                                    <span class="material-symbols-outlined">schedule</span>
+                                    <h5 class="font-headline-lg text-lg">Краткосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Разговорный интенсив</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский с нуля</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Преодоление языкового барьера</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Повседневные диалоги</li>
+                                </ul>
+                            </div>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface p-6 border-2 border-dashed border-outline-variant rounded-lg">
+                                <div class="flex items-center gap-2 mb-4 text-secondary">
+                                    <span class="material-symbols-outlined">calendar_today</span>
+                                    <h5 class="font-headline-lg text-lg">Долгосрочные программы</h5>
+                                </div>
+                                <ul class="space-y-3 font-body-md text-on-surface-variant dark:text-primary-fixed-dim">
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Свободный разговорный английский</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Полное погружение в язык</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Системное изучение языка</li>
+                                    <li class="flex items-start gap-2"><span class="text-secondary">✦</span> Английский для жизни, общения и уверенности</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="pt-6">
+                            <h5 class="font-headline-lg text-lg mb-4 text-on-surface dark:text-inverse-on-surface flex items-center gap-2">
+                                <span class="material-symbols-outlined text-secondary">priority_high</span> Частые запросы клиентов:
+                            </h5>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                                <div class="bg-amber-100 dark:bg-tertiary-container text-[#544600] p-4 rotate-[1deg] shadow-md border border-amber-200 rounded font-handwriting text-xl">«Учу много лет, но не говорю»</div>
+                                <div class="bg-emerald-100 dark:bg-[#b0f0d7]/30 text-[#002117] p-4 rotate-[-1deg] shadow-md border border-emerald-200 rounded font-handwriting text-xl">«Забываю слова»</div>
+                                <div class="bg-blue-100 dark:bg-blue-950/40 text-blue-900 dark:text-blue-100 p-4 rotate-[2deg] shadow-md border border-blue-200 rounded font-handwriting text-xl">«Стесняюсь ошибаться»</div>
+                                <div class="bg-red-100 dark:bg-red-950/40 text-red-900 dark:text-red-100 p-4 rotate-[-2deg] shadow-md border border-red-200 rounded font-handwriting text-xl">«Хочу понимать фильмы и речь»</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-12 md:py-20 px-4 md:px-margin-mobile bg-surface-bright dark:bg-surface relative overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none opacity-5" style="background-image: url('https://www.transparenttextures.com/patterns/60-lines.png');"></div>
+        <div class="max-w-3xl mx-auto relative z-10">
+            <div class="text-center mb-8">
+                <span class="font-annotation-sm text-secondary uppercase tracking-widest text-sm">Стоимость</span>
+                <h3 class="font-headline-lg text-2xl md:text-4xl mt-2 dark:text-inverse-on-surface">Одно занятие — один шаг к свободе</h3>
+            </div>
+
+            <!-- Ticket-style price card -->
+            <div class="relative bg-white dark:bg-surface-bright border-2 border-primary rounded-xl shadow-[6px_6px_0px_rgba(0,0,0,0.12)] overflow-hidden">
+                <!-- Top stripe -->
+                <div class="h-2 bg-secondary w-full"></div>
+
+                <div class="flex flex-col sm:flex-row items-stretch">
+                    <!-- Price block -->
+                    <div class="flex-1 p-6 md:p-10 flex flex-col justify-center gap-4">
+                        <div class="flex items-end gap-4 flex-wrap">
+                            <div class="flex flex-col">
+                                <span class="text-[10px] uppercase tracking-widest text-outline font-bold mb-1">Стоимость занятия</span>
+                                <div class="flex items-baseline gap-3">
+                                    <span class="font-headline-lg text-4xl md:text-5xl text-on-surface dark:text-inverse-on-surface">2 000 ₽</span>
+                                    <span class="font-annotation-sm text-xl text-secondary font-bold">/ $30</span>
+                                </div>
+                            </div>
+                        </div>
+                        <ul class="space-y-2 font-body-md text-on-surface-variant dark:text-primary-fixed-dim text-sm md:text-base">
+                            <li class="flex items-center gap-2"><span class="text-secondary font-bold">✦</span> Индивидуальный формат — только вы и преподаватель</li>
+                            <li class="flex items-center gap-2"><span class="text-secondary font-bold">✦</span> Онлайн — из любой точки мира</li>
+                        </ul>
+                    </div>
+
+                    <!-- Divider with cutouts -->
+                    <div class="hidden sm:flex flex-col items-center justify-center relative w-8">
+                        <div class="absolute -top-3 w-6 h-6 bg-surface-container-low dark:bg-inverse-surface rounded-full border-2 border-primary"></div>
+                        <div class="border-l-2 border-dashed border-outline-variant h-full"></div>
+                        <div class="absolute -bottom-3 w-6 h-6 bg-surface-container-low dark:bg-inverse-surface rounded-full border-2 border-primary"></div>
+                    </div>
+                    <div class="sm:hidden h-px mx-6 border-t-2 border-dashed border-outline-variant"></div>
+
+                    <!-- CTA block -->
+                    <div class="flex-shrink-0 flex flex-col items-center justify-center gap-4 p-6 md:p-10 bg-surface-container-lowest dark:bg-surface-container">
+                        <div class="text-center">
+                            <p class="font-annotation-sm text-xs text-outline uppercase tracking-widest mb-1">Готовы начать?</p>
+                            <p class="font-handwriting text-2xl text-secondary">Запишитесь сейчас</p>
+                        </div>
+                        <button onclick="openConsultationModal()" class="bg-tertiary-fixed text-on-tertiary-fixed font-headline-lg font-bold px-6 py-3 border-b-4 border-r-4 border-primary hover:translate-y-[2px] hover:translate-x-[2px] hover:shadow-none transition-all active:scale-95 whitespace-nowrap">
+                            Написать Оксане →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Education Chronology -->
+    <section class="py-12 md:py-24 px-4 md:px-margin-mobile" id="education">
+        <div class="max-w-5xl mx-auto">
+            <div class="relative bg-white dark:bg-surface-bright p-6 md:p-10 lg:p-16 deckled-edge shadow-xl border border-outline-variant">
+                <div class="absolute -top-5 -left-3 md:-top-6 md:-left-6 bg-tertiary text-on-tertiary p-2 md:p-3 rotate-[-10deg] font-annotation-sm text-xs md:text-sm">
+                    ОБРАЗОВАНИЕ И ОПЫТ
+                </div>
+                <h3 class="font-headline-lg text-2xl sm:text-3xl md:text-5xl mb-8 md:mb-12 text-center text-on-surface">Профессиональный путь</h3>
+                
+                <div class="space-y-12 relative">
+                    <!-- Timeline vertical line -->
+                    <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 border-l-2 border-dashed border-outline-variant hidden md:block"></div>
+                    
+                    <!-- 1999 г. -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-secondary text-white flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:ml-[-32px] md:absolute md:left-1/2 shadow-md">
+                            <span>1999</span>
+                            <span class="text-[9px] uppercase font-light">год</span>
+                        </div>
+                        <div class="md:w-1/2 md:pr-12 md:text-right w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Благовещенский Государственный Педагогический Университет</h5>
+                            <p class="text-on-surface-variant font-body-md">
+                                Диплом преподавателя. Специальность «Филология», квалификация: учитель английского и русского языков.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2006 г. -->
+                    <div class="flex flex-col md:flex-row-reverse gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-tertiary text-on-tertiary flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:mr-[-32px] md:absolute md:right-1/2 shadow-md">
+                            <span>2006</span>
+                            <span class="text-[9px] uppercase font-light">год</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12 w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Амурский Государственный Университет</h5>
+                            <p class="text-on-surface-variant font-body-md">
+                                Второе высшее образование. Специальность «Мировая экономика», квалификация: экономист.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2012 г. -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-secondary text-white flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:ml-[-32px] md:absolute md:left-1/2 shadow-md">
+                            <span>2012</span>
+                            <span class="text-[9px] uppercase font-light">год</span>
+                        </div>
+                        <div class="md:w-1/2 md:pr-12 md:text-right w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Международная организация «Прикладное Образование» (Applied Education), г. Москва</h5>
+                            <p class="text-on-surface-variant font-body-md mb-2">
+                                Обучение по методикам эффективного освоения английского языка Л. Рона Хаббарда. 
+                            </p>
+                            <div class="bg-surface-container-low dark:bg-inverse-surface/30 p-4 border border-dashed border-outline-variant rounded text-left inline-block">
+                                <p class="text-xs text-secondary font-bold uppercase mb-1">Особенности программы «English as a Second Language»:</p>
+                                <p class="text-xs text-on-surface-variant"><strong class="text-on-surface">Цель:</strong> основной акцент на преодоление языкового барьера и использование английского как полноценного средства общения в реальной жизни.</p>
+                                <p class="text-xs text-on-surface-variant mt-1"><strong class="text-on-surface">Методология:</strong> внедрение специальных технологий, помогающих освоить язык и оптимизировать сам процесс обучения.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- С 2012 г. -->
+                    <div class="flex flex-col md:flex-row-reverse gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-tertiary text-on-tertiary flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:mr-[-32px] md:absolute md:right-1/2 shadow-md">
+                            <span>2012</span>
+                            <span class="text-[9px] uppercase font-light">н.в.</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12 w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Школа-студия «Академия»</h5>
+                            <p class="text-on-surface-variant font-body-md">
+                                Работа в качестве репетитора, основатель и руководитель репетиторского центра Школа-студия «Академия». Общий стаж преподавания составляет более 15 лет, включая ценный опыт работы в государственных учреждениях в качестве преподавателя английского языка.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Раз в 2 года -->
+                    <div class="flex flex-col md:flex-row gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-secondary text-white flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:ml-[-32px] md:absolute md:left-1/2 shadow-md text-center p-1">
+                            <span class="text-[10px] leading-tight font-extrabold">Раз в 2</span>
+                            <span class="text-[8px] uppercase font-light">года</span>
+                        </div>
+                        <div class="md:w-1/2 md:pr-12 md:text-right w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Повышение квалификации</h5>
+                            <p class="text-on-surface-variant font-body-md">
+                                Обязательное прохождение актуальных курсов и вебинаров от действующих экспертов в сфере преподавания английского языка по эффективной подготовке к экзаменам ОГЭ и ЕГЭ, а также по передовым коммуникативным методикам.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- 2026 г. -->
+                    <div class="flex flex-col md:flex-row-reverse gap-8 items-start relative z-10">
+                        <div class="w-16 h-16 rounded-full bg-tertiary text-on-tertiary flex flex-col items-center justify-center font-bold text-xs flex-shrink-0 md:mr-[-32px] md:absolute md:right-1/2 shadow-md">
+                            <span>2026</span>
+                            <span class="text-[9px] uppercase font-light">год</span>
+                        </div>
+                        <div class="md:w-1/2 md:pl-12 w-full pl-12 md:pl-0">
+                            <h5 class="font-headline-lg text-xl md:text-2xl mb-2 text-on-surface">Курс «Языковое Танго»</h5>
+                            <p class="text-on-surface-variant font-body-md">
+                                Успешно завершила профильный курс «Языковое Танго». На сегодняшний день в полной мере обладаю основными практическими навыками лингвакоуча и тонкостями коммуникативной методики преподавания.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="mt-16 flex justify-center">
+                    <img alt="Образование и опыт" class="w-full max-w-lg h-48 object-cover rotate-[1deg] border-4 border-white shadow-lg" src="https://img.freepik.com/free-photo/top-view-globe-world-map_23-2148909590.jpg?semt=ais_hybrid&w=740&q=80"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Postcards from Alumni (Testimonials) -->
+    <section class="py-12 md:py-24 bg-surface-container-low dark:bg-inverse-surface overflow-hidden relative" id="testimonials">
+        <div class="max-w-6xl mx-auto px-margin-mobile">
+            <div class="text-center mb-16">
+                <span class="font-annotation-sm text-secondary uppercase tracking-widest">Почтовый ящик</span>
+                <h3 class="font-headline-lg text-3xl md:text-headline-lg mt-4 dark:text-inverse-on-surface">Отзывы со всего мира</h3>
+                <p class="font-annotation-sm text-on-surface-variant dark:text-outline-variant mt-2">Нажмите на любую открытку, чтобы перевернуть её и прочитать рукописную историю успеха!</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 perspective-1000">
+                <!-- Postcard 1 -->
+                <div class="relative h-[380px] sm:h-[420px] group">
+                    <div class="postcard-inner w-full h-full relative">
+                        <!-- Postcard Front -->
+                        <div class="absolute inset-0 bg-white dark:bg-surface p-6 shadow-xl border border-outline-variant flex flex-col justify-between rotate-[-1deg]">
+                            <div class="h-48 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1529655683826-aba9b3e77383?w=400&h=280&fit=crop&q=80" alt="Изображение Лондона" class="w-full h-full object-cover" onerror="this.src='https://picsum.photos/seed/london/400/280'">
+                                <div class="absolute top-2 left-2 bg-black/50 text-white px-2 py-0.5 text-xs uppercase font-label-caps">Лондон, Великобритания</div>
+                            </div>
+                            <div class="flex justify-between items-center mt-4">
+                                <div>
+                                    <h4 class="font-headline-lg text-lg text-on-surface">Анна Семенова</h4>
+                                    <p class="text-sm text-on-surface-variant">Релокация в Лондон</p>
+                                </div>
+                                <div class="w-12 h-12 border-2 border-dashed border-secondary rounded-full flex items-center justify-center text-secondary rotate-12">
+                                    <span class="material-symbols-outlined">mark_as_unread</span>
+                                </div>
+                            </div>
+                            <div class="text-right text-xs font-annotation-sm text-on-surface-variant">НАВЕДИТЕ, ЧТОБЫ ПРОЧЕСТЬ</div>
+                        </div>
+                        <!-- Postcard Back -->
+                        <div class="absolute inset-0 shadow-xl border border-outline-variant rotate-[-1deg] overflow-hidden hidden group-hover:block">
+                            <img src="4.jpg" alt="Анна в Лондоне" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x420?text=Загрузите+4.jpg'"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-5">
+                                <p class="font-handwriting text-lg text-white leading-snug mb-2">
+                                    "За 3 месяца с Оксаной я сняла квартиру в Кенсингтоне и сдала экзамен по вождению. Языкового барьера больше нет!"
+                                </p>
+                                <span class="font-handwriting text-base text-secondary-fixed-dim block">— С любовью, Анна</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postcard 2 -->
+                <div class="relative h-[380px] sm:h-[420px] group">
+                    <div class="postcard-inner w-full h-full relative">
+                        <!-- Postcard Front -->
+                        <div class="absolute inset-0 bg-white dark:bg-surface p-6 shadow-xl border border-outline-variant flex flex-col justify-between rotate-[2deg]">
+                            <div class="h-48 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=400&h=280&fit=crop&q=80" alt="Изображение Нью-Йорка" class="w-full h-full object-cover" onerror="this.src='https://picsum.photos/seed/newyork/400/280'">
+                                <div class="absolute top-2 left-2 bg-black/50 text-white px-2 py-0.5 text-xs uppercase font-label-caps">Нью-Йорк, США</div>
+                            </div>
+                            <div class="flex justify-between items-center mt-4">
+                                <div>
+                                    <h4 class="font-headline-lg text-lg text-on-surface">Михаил Ким</h4>
+                                    <p class="text-sm text-on-surface-variant">Tech Lead в стартапе, NY</p>
+                                </div>
+                                <div class="w-12 h-12 border-2 border-dashed border-tertiary rounded-full flex items-center justify-center text-tertiary rotate-[-12deg]">
+                                    <span class="material-symbols-outlined">send</span>
+                                </div>
+                            </div>
+                            <div class="text-right text-xs font-annotation-sm text-on-surface-variant">НАВЕДИТЕ, ЧТОБЫ ПРОЧЕСТЬ</div>
+                        </div>
+                        <!-- Postcard Back -->
+                        <div class="absolute inset-0 shadow-xl border border-outline-variant rotate-[2deg] overflow-hidden hidden group-hover:block">
+                            <img src="5.jpg" alt="Михаил в Бруклине" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x420?text=Загрузите+5.jpg'"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-5">
+                                <p class="font-handwriting text-lg text-white leading-snug mb-2">
+                                    "Оксана провела симуляцию интервью на корпоративном сленге. Я блестяще защитил проект и устроился в Бруклине!"
+                                </p>
+                                <span class="font-handwriting text-base text-secondary-fixed-dim block">— С уважением, Миша</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Postcard 3 -->
+                <div class="relative h-[380px] sm:h-[420px] group">
+                    <div class="postcard-inner w-full h-full relative">
+                        <!-- Postcard Front -->
+                        <div class="absolute inset-0 bg-white dark:bg-surface p-6 shadow-xl border border-outline-variant flex flex-col justify-between rotate-[-2deg]">
+                            <div class="h-48 overflow-hidden relative">
+                                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&h=280&fit=crop&q=80" alt="Изображение Сиднея" class="w-full h-full object-cover" onerror="this.src='https://picsum.photos/seed/sydney/400/280'">
+                                <div class="absolute top-2 left-2 bg-black/50 text-white px-2 py-0.5 text-xs uppercase font-label-caps">Сидней, Австралия</div>
+                            </div>
+                            <div class="flex justify-between items-center mt-4">
+                                <div>
+                                    <h4 class="font-headline-lg text-lg text-on-surface">Елена Ростова</h4>
+                                    <p class="text-sm text-on-surface-variant">Цифровой кочевник</p>
+                                </div>
+                                <div class="w-12 h-12 border-2 border-dashed border-primary rounded-full flex items-center justify-center text-primary rotate-45">
+                                    <span class="material-symbols-outlined">explore</span>
+                                </div>
+                            </div>
+                            <div class="text-right text-xs font-annotation-sm text-on-surface-variant">НАВЕДИТЕ, ЧТОБЫ ПРОЧЕСТЬ</div>
+                        </div>
+                        <!-- Postcard Back -->
+                        <div class="absolute inset-0 shadow-xl border border-outline-variant rotate-[-2deg] overflow-hidden hidden group-hover:block">
+                            <img src="6.jpg" alt="Елена на серфинге" class="w-full h-full object-cover" onerror="this.src='https://placehold.co/400x420?text=Загрузите+6.jpg'"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex flex-col justify-end p-5">
+                                <p class="font-handwriting text-lg text-white leading-snug mb-2">
+                                    "Теперь я болтаю с серферами на пляжах, решаю вопросы при задержках рейсов и нахожу друзей по всему миру!"
+                                </p>
+                                <span class="font-handwriting text-base text-secondary-fixed-dim block">— До встречи, Лена</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Видеоотзывы -->
+        <div class="max-w-6xl mx-auto px-margin-mobile mt-20">
+            <div class="text-center mb-10">
+                <span class="inline-block bg-tertiary-fixed text-on-tertiary-fixed px-5 py-2 font-headline-lg text-lg rotate-[-1deg] shadow-md border-b-4 border-r-4 border-primary">
+                    🎬 Видеоотзывы
+                </span>
+                <p class="font-annotation-sm text-on-surface-variant dark:text-outline-variant mt-4">Живые истории от реальных учеников — нажмите, чтобы посмотреть</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Видео 1 -->
+                <a href="https://cloud.mail.ru/public/vVm8/cnq61GKmA" target="_blank" rel="noopener"
+                   class="group relative flex flex-col items-center bg-white dark:bg-surface-bright border border-outline-variant shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 polaroid-frame overflow-hidden">
+                    <div class="w-full h-44 bg-surface-container-high dark:bg-inverse-surface flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-secondary/20 to-tertiary/20"></div>
+                        <div class="w-16 h-16 rounded-full bg-tertiary-fixed border-4 border-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl text-on-tertiary-fixed" style="font-variation-settings:'FILL' 1">play_arrow</span>
+                        </div>
+                        <div class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-0.5 rounded font-label-caps">ВИДЕО</div>
+                    </div>
+                    <div class="p-4 w-full">
+                        <p class="font-headline-lg text-base text-on-surface">Отзыв #1</p>
+                        <p class="font-annotation-sm text-sm text-on-surface-variant mt-1">Нажмите, чтобы посмотреть →</p>
+                    </div>
+                </a>
+                <!-- Видео 2 -->
+                <a href="https://cloud.mail.ru/public/pFgB/C2AsC3qsQ" target="_blank" rel="noopener"
+                   class="group relative flex flex-col items-center bg-white dark:bg-surface-bright border border-outline-variant shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 polaroid-frame overflow-hidden rotate-[1deg]">
+                    <div class="w-full h-44 bg-surface-container-high dark:bg-inverse-surface flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-secondary/20"></div>
+                        <div class="w-16 h-16 rounded-full bg-tertiary-fixed border-4 border-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl text-on-tertiary-fixed" style="font-variation-settings:'FILL' 1">play_arrow</span>
+                        </div>
+                        <div class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-0.5 rounded font-label-caps">ВИДЕО</div>
+                    </div>
+                    <div class="p-4 w-full">
+                        <p class="font-headline-lg text-base text-on-surface">Отзыв #2</p>
+                        <p class="font-annotation-sm text-sm text-on-surface-variant mt-1">Нажмите, чтобы посмотреть →</p>
+                    </div>
+                </a>
+                <!-- Видео 3 -->
+                <a href="https://cloud.mail.ru/public/HkTa/V6BKtudmQ" target="_blank" rel="noopener"
+                   class="group relative flex flex-col items-center bg-white dark:bg-surface-bright border border-outline-variant shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 polaroid-frame overflow-hidden rotate-[-1deg]">
+                    <div class="w-full h-44 bg-surface-container-high dark:bg-inverse-surface flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-tertiary/20 to-primary/20"></div>
+                        <div class="w-16 h-16 rounded-full bg-tertiary-fixed border-4 border-primary flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                            <span class="material-symbols-outlined text-4xl text-on-tertiary-fixed" style="font-variation-settings:'FILL' 1">play_arrow</span>
+                        </div>
+                        <div class="absolute bottom-2 right-2 bg-black/60 text-white text-xs px-2 py-0.5 rounded font-label-caps">ВИДЕО</div>
+                    </div>
+                    <div class="p-4 w-full">
+                        <p class="font-headline-lg text-base text-on-surface">Отзыв #3</p>
+                        <p class="font-annotation-sm text-sm text-on-surface-variant mt-1">Нажмите, чтобы посмотреть →</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Travel English Quiz Section -->
+    <section class="py-12 md:py-24 px-4 md:px-margin-mobile bg-surface-container-high dark:bg-surface-bright relative" id="quiz">
+        <div class="max-w-3xl mx-auto">
+            <!-- Vintage Paper notebook container -->
+            <div class="bg-[#fcfaf2] text-on-surface p-6 md:p-8 lg:p-12 border-t-[12px] border-secondary shadow-2xl relative rounded-md">
+                <!-- Holes for spiral notebook effect -->
+                <div class="absolute -top-4 left-4 right-4 flex justify-between px-4">
+                    <div class="w-4 h-8 bg-zinc-400 dark:bg-zinc-600 rounded-full border border-zinc-500 shadow-inner"></div>
+                    <div class="w-4 h-8 bg-zinc-400 dark:bg-zinc-600 rounded-full border border-zinc-500 shadow-inner"></div>
+                    <div class="w-4 h-8 bg-zinc-400 dark:bg-zinc-600 rounded-full border border-zinc-500 shadow-inner"></div>
+                    <div class="w-4 h-8 bg-zinc-400 dark:bg-zinc-600 rounded-full border border-zinc-500 shadow-inner"></div>
+                    <div class="w-4 h-8 bg-zinc-400 dark:bg-zinc-600 rounded-full border border-zinc-500 shadow-inner"></div>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <span class="inline-block bg-text bg-tertiary-fixed text-on-tertiary-fixed font-bold text-xs uppercase px-3 py-1 rotate-1 shadow-sm mb-4">Тест по Travel English</span>
+                    <h3 class="font-headline-lg text-2xl md:text-4xl text-[#24231e]" id="quiz-title">Готовы ли вы к путешествию?</h3>
+                    <p class="text-sm font-annotation-sm text-on-surface-variant mt-2" id="quiz-subtitle">Ответьте на 5 вопросов, чтобы проверить свои знания английского для поездок.</p>
+                </div>
+
+                <!-- Quiz Interactive Container -->
+                <div id="quiz-container" class="mt-12 min-h-[300px] flex flex-col justify-between">
+                    <!-- Progress bar -->
+                    <div class="w-full bg-zinc-200 h-2 rounded-full overflow-hidden mb-8">
+                        <div id="quiz-progress" class="bg-secondary h-full transition-all duration-300 w-0"></div>
+                    </div>
+
+                    <!-- Slide Content Area -->
+                    <div id="quiz-content" class="transition-opacity duration-300 opacity-100 flex-grow">
+                        <!-- Content dynamically injected by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Two-Stage Consultation Modal Overlay -->
+<div id="ticket-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[100] hidden items-center justify-center p-4">
+    <div class="bg-surface-bright max-w-2xl w-full border-4 border-double border-primary p-6 md:p-8 rounded-xl shadow-2xl relative paper-texture max-h-[90vh] overflow-y-auto">
+        <!-- Close Button -->
+        <button onclick="toggleTicketModal(false)" class="absolute top-4 right-4 text-primary hover:rotate-90 transition-transform z-50">
+            <span class="material-symbols-outlined text-3xl">close</span>
+        </button>
+
+        <!-- STAGE 1: Booking Form (Name and Messenger Selector inspired by image_f2daa4.png) -->
+        <div id="booking-stage-form" class="space-y-6">
+            <div class="text-center mb-4">
+                <span class="inline-block bg-secondary text-white px-3 py-1 font-annotation-sm text-xs rounded rotate-[-2deg]">РЕГИСТРАЦИЯ НА РЕЙС</span>
+                <h3 class="font-headline-lg text-2xl md:text-3xl mt-2 text-on-surface">Запись на консультацию</h3>
+                <p class="text-sm font-annotation-sm text-on-surface-variant">Выберите удобный мессенджер для мгновенной связи и записи:</p>
+            </div>
+
+            <!-- Stylized Boarding Ticket Booking Card Form Container -->
+            <div class="border-2 border-dashed border-outline-variant bg-white dark:bg-surface-bright/5 p-6 rounded-lg relative overflow-hidden shadow-md">
+                <!-- Half Airplane background silhouette similar to layout style -->
+                <div class="absolute inset-0 z-0 opacity-[0.07] pointer-events-none flex items-center justify-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyzDKukhdFNz-NkQzPX4NruTMPT_xiZgqpwQ&s" alt="Фон самолета" class="w-2/3 h-auto object-contain">
+                </div>
+
+                <div class="relative z-10 space-y-6">
+                    <!-- Passenger Info -->
+                    <div class="flex flex-col gap-1">
+                        <label class="text-[10px] text-outline font-bold uppercase tracking-wide">ПРОФИЛЬ ПАССАЖИРА</label>
+                        <h4 class="font-headline-lg text-lg text-on-surface uppercase border-b-2 border-outline-variant pb-1">ОФОРМЛЕНИЕ ПОСАДОЧНОГО ТАЛОНА</h4>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <span class="text-[10px] text-outline font-bold uppercase">ОТПРАВЛЕНИЕ</span>
+                            <p class="font-headline-lg text-md text-on-surface">Языковой барьер</p>
+                        </div>
+                        <div>
+                            <span class="text-[10px] text-outline font-bold uppercase">НАЗНАЧЕНИЕ</span>
+                            <p class="font-headline-lg text-md text-secondary">Свобода общения</p>
+                        </div>
+                    </div>
+
+                    <!-- Messenger Choices (WhatsApp / Telegram) - ENLARGED BUTTONS -->
+                    <div class="pt-2">
+                        <span class="text-[10px] text-outline font-bold uppercase block mb-3 text-center md:text-left">Выберите способ моментальной связи:</span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <!-- WhatsApp Selection Button -->
+                            <button onclick="handleSocialRegister('WhatsApp')" class="border-2 border-emerald-500 bg-emerald-50/50 dark:bg-emerald-950/20 text-[#002117] dark:text-emerald-100 hover:bg-emerald-100 dark:hover:bg-emerald-900/30 flex flex-col items-center justify-center p-8 rounded-xl transition-all text-center font-bold font-body-md group shadow-md gap-3 cursor-pointer">
+                                <svg class="w-10 h-10 text-emerald-600 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.982L2 22l5.13-1.348a9.96 9.96 0 004.88 1.282c5.507 0 9.99-4.478 9.99-10.005C22.002 6.478 17.519 2 12.012 2zm6.368 14.246c-.276.774-1.594 1.405-2.205 1.484-.559.072-1.287.126-3.818-.921-3.237-1.336-5.325-4.63-5.485-4.845-.16-.215-1.288-1.716-1.288-3.276 0-1.56.812-2.327 1.101-2.635.29-.307.636-.384.849-.384.212 0 .424.001.609.01.189.009.444-.072.695.533.256.619.873 2.128.948 2.282.076.154.127.334.025.539-.101.205-.152.333-.304.513-.153.18-.321.4-.457.537-.152.153-.311.32-.134.624.177.302.788 1.302 1.688 2.103.9 1.03 2.052 1.347 2.36 1.493.308.146.488.12.67-.091.18-.21.78-.908.99-1.217.211-.309.42-.257.708-.15.29.108 1.84.867 2.155 1.025.314.158.524.235.599.364.075.129.075.748-.201 1.522z"/>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="text-xl font-headline-lg text-emerald-800 dark:text-emerald-100">Через WhatsApp</span>
+                                    <span class="text-xs font-normal opacity-75 mt-1">Начать диалог</span>
+                                </div>
+                            </button>
+
+                            <!-- Telegram Selection Button -->
+                            <button onclick="handleSocialRegister('Telegram')" class="border-2 border-blue-500 bg-blue-50/50 dark:bg-blue-950/20 text-blue-900 dark:text-blue-100 hover:bg-blue-100 dark:hover:bg-blue-900/30 flex flex-col items-center justify-center p-8 rounded-xl transition-all text-center font-bold font-body-md group shadow-md gap-3 cursor-pointer">
+                                <svg class="w-10 h-10 text-blue-600 flex-shrink-0 group-hover:scale-110 transition-transform duration-300" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.11.02-1.93 1.23-5.46 3.62-.51.35-.98.53-1.39.51-.46-.01-1.33-.26-1.98-.47-.8-.26-1.43-.4-1.38-.85.03-.23.35-.47.96-.71 3.76-1.64 6.27-2.72 7.53-3.25 3.58-1.48 4.32-1.7 4.81-1.7.11 0 .35.03.5.15.13.1.17.24.18.34-.01.07.01.2-.01.28z"/>
+                                </svg>
+                                <div class="flex flex-col">
+                                    <span class="text-xl font-headline-lg text-blue-800 dark:text-blue-100">Через Telegram</span>
+                                    <span class="text-xs font-normal opacity-75 mt-1">Написать Оксане</span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- STAGE 2: Ticket Confirm (Hidden initially, shown after form submission) -->
+        <div id="booking-stage-ticket" class="hidden space-y-6 animate-fade-in">
+            <div class="text-center mb-6">
+                <span class="inline-block bg-secondary text-white px-3 py-1 font-annotation-sm text-xs rounded rotate-[-2deg]">ПОСАДОЧНЫЙ ТАЛОН СОЗДАН</span>
+                <h3 class="font-headline-lg text-2xl md:text-3xl mt-2 text-on-surface">Добро пожаловать на борт!</h3>
+                <p class="text-sm font-annotation-sm text-on-surface-variant">Мы зарезервировали для вас место у окна для вводного полета-диагностики.</p>
+            </div>
+
+            <!-- Ticket Object -->
+            <div class="border-2 border-primary bg-white rounded-lg p-6 relative overflow-hidden">
+                <!-- Ticket cutouts left/right decoration -->
+                <div class="absolute top-1/2 -left-3 w-6 h-6 bg-surface-bright rounded-full border-r-2 border-primary transform -translate-y-1/2"></div>
+                <div class="absolute top-1/2 -right-3 w-6 h-6 bg-surface-bright rounded-full border-l-2 border-primary transform -translate-y-1/2"></div>
+                
+                <div class="flex justify-between items-center pb-4 border-b-2 border-dashed border-outline-variant">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-secondary">airplane_ticket</span>
+                        <span class="font-label-caps text-sm tracking-widest text-primary font-bold">КОУЧИНГ-РЕЙС 101</span>
+                    </div>
+                    <div class="bg-emerald-500/10 text-emerald-700 px-3 py-1 rounded text-xs font-bold uppercase tracking-wider">Подтверждено</div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
+                    <div class="space-y-1">
+                        <span class="text-[10px] text-outline font-bold uppercase tracking-wide">ИМЯ ПАССАЖИРА</span>
+                        <p id="ticket-passenger" class="font-headline-lg text-lg text-on-surface">БУДУЩИЙ СПИКЕР</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[10px] text-outline font-bold uppercase tracking-wide">ДАТА ПОСАДКИ</span>
+                        <p id="ticket-date" class="font-headline-lg text-lg text-on-surface">СЕГОДНЯ</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-[10px] text-outline font-bold uppercase tracking-wide">МЕСТО В САЛОНЕ</span>
+                        <p id="ticket-seat" class="font-headline-lg text-lg text-secondary">07F (У ОКНА)</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-4 pt-6 mt-6 border-t border-dashed border-outline-variant">
+                    <div>
+                        <span class="text-[10px] text-outline font-bold uppercase">ОТКУДА (ОТПРАВЛЕНИЕ)</span>
+                        <p class="font-headline-lg text-md text-on-surface">Языковая неуверенность</p>
+                    </div>
+                    <div>
+                        <span class="text-[10px] text-outline font-bold uppercase">КУДА (НАЗНАЧЕНИЕ)</span>
+                        <p class="font-headline-lg text-md text-secondary">Свободный английский</p>
+                    </div>
+                </div>
+
+                <!-- Barcode stamp mimicry -->
+                <div class="mt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                    <div class="text-center md:text-left">
+                        <p class="text-[9px] font-mono tracking-widest text-outline">КОД БРОНИРОВАНИЯ: <span id="ticket-booking-code">XPT901</span></p>
+                        <div class="h-8 w-48 bg-[url('https://www.transparenttextures.com/patterns/60-lines.png')] opacity-60 border border-outline mt-1 bg-repeat-x"></div>
+                    </div>
+                    <!-- Ink stamp graphic -->
+                    <div class="w-24 h-24 rounded-full border-4 border-dashed border-red-500/60 flex flex-col items-center justify-center rotate-12 text-red-500/60 font-bold select-none p-1 pointer-events-none">
+                        <span class="text-[10px] tracking-widest uppercase">ОДОБРЕНО</span>
+                        <span class="material-symbols-outlined text-2xl">flight_takeoff</span>
+                        <span class="text-[8px] tracking-wider uppercase">КОУЧ ОКСАНА</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row justify-end gap-4">
+                <button onclick="toggleTicketModal(false)" class="bg-primary text-white font-bold px-6 py-2 border-2 border-primary hover:bg-on-primary-container transition-all text-sm">
+                    Закрыть окно
+                </button>
+                <button onclick="window.print();" class="bg-tertiary-fixed text-on-tertiary-fixed font-bold px-6 py-2 border-2 border-primary hover:translate-y-[1px] transition-all text-sm flex items-center justify-center gap-2">
+                    <span class="material-symbols-outlined text-sm">print</span> Распечатать билет
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface border-t-2 border-outline-variant relative overflow-hidden w-full transition-colors duration-300">
+    <div class="absolute bottom-0 right-0 w-24 h-24 bg-[url('https://www.transparenttextures.com/patterns/60-lines.png')] opacity-10 rotate-45"></div>
+    <div class="flex flex-col md:flex-row justify-between items-start gap-8 md:gap-gutter p-4 md:p-margin-mobile lg:p-margin-desktop max-w-full relative z-10">
+        <div>
+            <h2 class="font-headline-lg text-headline-lg-mobile text-primary dark:text-tertiary-fixed mb-4">ОКСАНА ПЕТРОВСКАЯ</h2>
+            <p class="font-annotation-sm text-on-surface-variant dark:text-outline-variant max-w-xs">Помогаю вам уверенно перемещаться по миру благодаря живому английскому коучингу.</p>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-label-caps text-primary dark:text-tertiary-fixed-dim">Быстрые ссылки</p>
+            <div class="flex flex-col gap-2 font-annotation-sm">
+                <a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary hover:underline decoration-2" href="#services">Услуги</a>
+                <a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary hover:underline decoration-2" href="#education">Образование</a>
+                <a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary hover:underline decoration-2" href="#testimonials">Отзывы</a>
+                <a class="text-on-surface-variant dark:text-outline-variant hover:text-secondary hover:underline decoration-2" href="#quiz">Тест по английскому</a>
+            </div>
+        </div>
+        <div class="flex flex-col gap-4">
+            <p class="font-label-caps text-primary dark:text-tertiary-fixed-dim">Контакты</p>
+            <div class="flex flex-col gap-3">
+                <a href="tel:+79622844253" class="flex items-center gap-2 text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors font-annotation-sm text-sm">
+                    <span class="material-symbols-outlined text-secondary" style="font-size:18px">call</span>
+                    +7 962 284-42-53
+                </a>
+                <a href="https://t.me/Oks_ptrvskaya" target="_blank" rel="noopener" class="flex items-center gap-2 text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors font-annotation-sm text-sm">
+                    <svg class="w-[18px] h-[18px] text-secondary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.11.02-1.93 1.23-5.46 3.62-.51.35-.98.53-1.39.51-.46-.01-1.33-.26-1.98-.47-.8-.26-1.43-.4-1.38-.85.03-.23.35-.47.96-.71 3.76-1.64 6.27-2.72 7.53-3.25 3.58-1.48 4.32-1.7 4.81-1.7.11 0 .35.03.5.15.13.1.17.24.18.34-.01.07.01.2-.01.28z"/></svg>
+                    @oks_ptrvskaya
+                </a>
+                <a href="https://www.instagram.com/oks_ptrvskaya" target="_blank" rel="noopener" class="flex items-center gap-2 text-on-surface-variant dark:text-outline-variant hover:text-secondary transition-colors font-annotation-sm text-sm">
+                    <svg class="w-[18px] h-[18px] text-secondary flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    @oks_ptrvskaya
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="px-4 md:px-margin-mobile md:px-margin-desktop py-6 border-t border-outline-variant flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 opacity-60">
+        <p class="font-annotation-sm text-annotation-sm text-on-surface-variant dark:text-outline-variant">
+            © 2026 Оксана Петровская • Английский коучинг в стиле путешествий
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <button onclick="document.getElementById('ip-modal').classList.remove('hidden')" class="font-annotation-sm text-annotation-sm text-on-surface-variant hover:text-secondary underline decoration-dashed underline-offset-2 transition-colors">
+                Информация об ИП
+            </button>
+            <button onclick="document.getElementById('oferta-modal').classList.remove('hidden')" class="font-annotation-sm text-annotation-sm text-on-surface-variant hover:text-secondary underline decoration-dashed underline-offset-2 transition-colors">
+                Договор публичной оферты
+            </button>
+            <button onclick="document.getElementById('privacy-modal').classList.remove('hidden')" class="font-annotation-sm text-annotation-sm text-on-surface-variant hover:text-secondary underline decoration-dashed underline-offset-2 transition-colors">
+                Политика конфиденциальности
+            </button>
+        </div>
+    </div>
+</footer>
+
+<!-- Модальное окно: Политика конфиденциальности -->
+<div id="privacy-modal" class="hidden fixed inset-0 z-[999] flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="relative bg-white dark:bg-surface-bright max-w-2xl w-full shadow-2xl border-2 border-outline-variant rounded-lg overflow-hidden flex flex-col" style="max-height:90vh">
+        <div class="bg-secondary text-white px-6 py-4 flex items-center justify-between flex-shrink-0">
+            <h3 class="font-headline-lg text-base md:text-lg leading-tight">Политика конфиденциальности</h3>
+            <button onclick="document.getElementById('privacy-modal').classList.add('hidden')" class="w-8 h-8 flex items-center justify-center hover:bg-white/20 rounded transition-colors flex-shrink-0 ml-4">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="overflow-y-auto p-6 space-y-5 font-body-md text-sm text-on-surface leading-relaxed">
+            <div class="text-center space-y-1">
+                <p class="font-headline-lg text-base uppercase tracking-wide">Политика конфиденциальности</p>
+                <p class="text-on-surface-variant text-xs">ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА</p>
+            </div>
+            <p class="text-on-surface-variant">Настоящая Политика конфиденциальности определяет порядок обработки и защиты персональных данных пользователей сайта.</p>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">1. Общие положения</p>
+                <p>1.1. Оператором персональных данных является ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА (ИНН 280118385390).</p>
+                <p>1.2. Использование сайта означает безоговорочное согласие пользователя с настоящей Политикой и условиями обработки его персональных данных.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">2. Какие данные обрабатываются</p>
+                <p>2.1. Мы собираем только ту информацию, которую пользователь добровольно предоставляет при переходе в мессенджер Telegram для записи на занятия:</p>
+                <ul class="list-disc pl-5 space-y-1 text-on-surface-variant">
+                    <li>Имя (никнейм) пользователя;</li>
+                    <li>Контактные данные (номер телефона, если он указан в профиле Telegram);</li>
+                    <li>Текст сообщения, направляемого пользователем.</li>
+                </ul>
+                <p>2.2. Сайт может автоматически собирать техническую информацию через файлы cookies и счётчики аналитики (IP-адрес, тип браузера, время посещения) для улучшения работы ресурса.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">3. Цели обработки данных</p>
+                <p>3.1. Обработка данных осуществляется исключительно с целью:</p>
+                <ul class="list-disc pl-5 space-y-1 text-on-surface-variant">
+                    <li>Связи с пользователем для предоставления консультаций и записи на услуги;</li>
+                    <li>Исполнения обязательств по договору оказания репетиторских услуг.</li>
+                </ul>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">4. Конфиденциальность и передача данных</p>
+                <p>4.1. ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА обеспечивает конфиденциальность предоставленных данных.</p>
+                <p>4.2. Данные не передаются третьим лицам, за исключением случаев, предусмотренных законодательством РФ.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">5. Права пользователя</p>
+                <p>5.1. Пользователь имеет право в любой момент отозвать согласие на обработку персональных данных, направив соответствующее уведомление по телефону: <a href="tel:+79622844253" class="text-secondary underline">+7 962 284-42-53</a>.</p>
+                <p>5.2. Пользователь имеет право на получение информации, касающейся обработки его персональных данных.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">6. Заключительные положения</p>
+                <p>6.1. Оператор имеет право вносить изменения в настоящую Политику. Новая редакция вступает в силу с момента её размещения на сайте.</p>
+            </div>
+
+            <div class="border-t border-outline-variant pt-4 space-y-1 text-xs text-on-surface-variant">
+                <p class="font-bold text-on-surface uppercase tracking-wide text-xs mb-2">Контактная информация</p>
+                <p>ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА</p>
+                <p>ИНН: 280118385390</p>
+                <p>Телефон: <a href="tel:+79622844253" class="text-secondary underline">+7 962 284-42-53</a></p>
+            </div>
+        </div>
+        <div class="flex-shrink-0 px-6 py-4 border-t border-outline-variant flex justify-end">
+            <button onclick="document.getElementById('privacy-modal').classList.add('hidden')" class="bg-secondary text-white font-bold px-6 py-2 hover:bg-on-secondary-container transition-colors text-sm">
+                Закрыть
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно: Договор публичной оферты -->
+<div id="oferta-modal" class="hidden fixed inset-0 z-[999] flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="relative bg-white dark:bg-surface-bright max-w-2xl w-full shadow-2xl border-2 border-outline-variant rounded-lg overflow-hidden flex flex-col" style="max-height:90vh">
+        <div class="bg-secondary text-white px-6 py-4 flex items-center justify-between flex-shrink-0">
+            <h3 class="font-headline-lg text-base md:text-lg leading-tight">Договор публичной оферты</h3>
+            <button onclick="document.getElementById('oferta-modal').classList.add('hidden')" class="w-8 h-8 flex items-center justify-center hover:bg-white/20 rounded transition-colors flex-shrink-0 ml-4">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="overflow-y-auto p-6 space-y-5 font-body-md text-sm text-on-surface leading-relaxed">
+            <div class="text-center space-y-1">
+                <p class="font-headline-lg text-base uppercase tracking-wide">Договор публичной оферты на оказание репетиторских услуг</p>
+                <p class="text-on-surface-variant text-xs">г. Благовещенск &nbsp;•&nbsp; 2026 г.</p>
+            </div>
+            <p class="text-on-surface-variant">Индивидуальный предприниматель Петровская Оксана Александровна, действующая на основании Свидетельства о государственной регистрации (далее — Исполнитель), публикует настоящий договор, являющийся публичной офертой в соответствии со ст. 437 ГК РФ.</p>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">1. ПРЕДМЕТ ДОГОВОРА</p>
+                <p>1.1. Исполнитель обязуется оказать образовательные (репетиторские) услуги, а Заказчик — оплатить их.</p>
+                <p>1.2. Услуги оказываются в форме индивидуальных или групповых занятий (онлайн/офлайн).</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">2. ПОРЯДОК ОКАЗАНИЯ УСЛУГ</p>
+                <p>2.1. Услуги оказываются согласно расписанию, согласованному сторонами.</p>
+                <p>2.2. Заказчик обязан своевременно информировать об отмене занятия (не позднее чем за 12 часов). В противном случае занятие считается проведённым и подлежит оплате.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">3. СТОИМОСТЬ И ПОРЯДОК РАСЧЁТОВ</p>
+                <p>3.1. Стоимость услуг определяется текущим прайс-листом Исполнителя.</p>
+                <p>3.2. Оплата производится в порядке 100% предоплаты.</p>
+                <p>3.3. Реквизиты для оплаты:</p>
+                <div class="bg-surface-container-low rounded-lg p-4 space-y-1.5 text-xs border border-outline-variant">
+                    <p><span class="font-bold">Наименование:</span> ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА</p>
+                    <p><span class="font-bold">ИНН:</span> 280118385390</p>
+                    <p><span class="font-bold">Банк:</span> ФИЛИАЛ «ЦЕНТРАЛЬНЫЙ» БАНКА ВТБ (ПАО)</p>
+                    <p><span class="font-bold">БИК:</span> 044525411</p>
+                    <p><span class="font-bold">Корр. счёт:</span> 30101810145250000411</p>
+                    <p><span class="font-bold">Расчётный счёт:</span> 40802810108490001789</p>
+                </div>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">4. ОТВЕТСТВЕННОСТЬ СТОРОН</p>
+                <p>4.1. Исполнитель не несёт ответственности за несоблюдение Заказчиком рекомендаций по обучению и отсутствие прогресса, если это вызвано невыполнением заданий.</p>
+                <p>4.2. Исполнитель не несёт ответственности за перебои в работе сети Интернет, находящиеся вне зоны его контроля.</p>
+            </div>
+
+            <div class="space-y-2">
+                <p class="font-headline-lg font-bold">5. ЗАКЛЮЧИТЕЛЬНЫЕ ПОЛОЖЕНИЯ</p>
+                <p>5.1. Оплата услуг Заказчиком является полным и безоговорочным акцептом условий настоящей оферты.</p>
+                <p>5.2. Срок действия договора: с момента акцепта до выполнения сторонами своих обязательств.</p>
+            </div>
+
+            <div class="border-t border-outline-variant pt-4 space-y-1.5 text-xs text-on-surface-variant">
+                <p class="font-bold text-on-surface uppercase tracking-wide text-xs mb-2">Реквизиты исполнителя</p>
+                <p>ИП ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА</p>
+                <p>ИНН: 280118385390</p>
+                <p>Банк: ФИЛИАЛ «ЦЕНТРАЛЬНЫЙ» БАНКА ВТБ (ПАО)</p>
+                <p>БИК: 044525411 &nbsp;•&nbsp; К/с: 30101810145250000411</p>
+                <p>Р/с: 40802810108490001789</p>
+            </div>
+        </div>
+        <div class="flex-shrink-0 px-6 py-4 border-t border-outline-variant flex justify-end">
+            <button onclick="document.getElementById('oferta-modal').classList.add('hidden')" class="bg-secondary text-white font-bold px-6 py-2 hover:bg-on-secondary-container transition-colors text-sm">
+                Закрыть
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- Модальное окно: Информация об ИП -->
+<div id="ip-modal" class="hidden fixed inset-0 z-[999] flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="relative bg-white dark:bg-surface-bright max-w-md w-full shadow-2xl border-2 border-outline-variant rounded-lg overflow-hidden">
+        <div class="bg-secondary text-white px-6 py-4 flex items-center justify-between">
+            <h3 class="font-headline-lg text-lg">Информация об ИП</h3>
+            <button onclick="document.getElementById('ip-modal').classList.add('hidden')" class="w-8 h-8 flex items-center justify-center hover:bg-white/20 rounded transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="p-6 space-y-3 font-body-md text-sm">
+            <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">Наименование</span>
+                <span class="text-on-surface font-medium">Индивидуальный предприниматель ПЕТРОВСКАЯ ОКСАНА АЛЕКСАНДРОВНА</span>
+            </div>
+            <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">ИНН</span>
+                <span class="text-on-surface font-medium">280118385390</span>
+            </div>
+            <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">Банк</span>
+                <span class="text-on-surface font-medium">ФИЛИАЛ «ЦЕНТРАЛЬНЫЙ» БАНКА ВТБ (ПАО)</span>
+            </div>
+            <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">БИК</span>
+                <span class="text-on-surface font-medium">044525411</span>
+            </div>
+            <div class="flex flex-col gap-1 pb-3 border-b border-outline-variant">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">Корреспондентский счёт</span>
+                <span class="text-on-surface font-medium tracking-wide">30101810145250000411</span>
+            </div>
+            <div class="flex flex-col gap-1">
+                <span class="text-[10px] uppercase tracking-widest text-outline font-bold">Расчётный счёт</span>
+                <span class="text-on-surface font-medium tracking-wide">40802810108490001789</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Smooth scroll interactions
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Mobile Drawer Logic
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const closeDrawerBtn = document.getElementById('close-drawer-btn');
+    const drawerLinks = document.querySelectorAll('.drawer-link');
+
+    function toggleDrawer(isOpen) {
+        if (isOpen) {
+            mobileDrawer.classList.remove('translate-x-full');
+        } else {
+            mobileDrawer.classList.add('translate-x-full');
+        }
+    }
+
+    if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', () => toggleDrawer(true));
+    if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', () => toggleDrawer(false));
+    drawerLinks.forEach(link => link.addEventListener('click', () => toggleDrawer(false)));
+
+    // Theme Switcher Logic
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeToggleMobileBtn = document.getElementById('theme-toggle-mobile');
+    const htmlElement = document.documentElement;
+
+    function toggleTheme() {
+        if (htmlElement.classList.contains('light')) {
+            htmlElement.classList.remove('light');
+            htmlElement.classList.add('dark');
+            localStorage.setItem('theme', 'dark');
+        } else {
+            htmlElement.classList.remove('dark');
+            htmlElement.classList.add('light');
+            localStorage.setItem('theme', 'light');
+        }
+    }
+
+    if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
+    if (themeToggleMobileBtn) themeToggleMobileBtn.addEventListener('click', toggleTheme);
+
+    // Load saved theme choice
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) {
+        htmlElement.className = savedTheme;
+    }
+
+    // Interactive Services Tabs switcher
+    function switchServiceTab(tabId) {
+        // Hide all contents
+        const contents = document.querySelectorAll('.srv-content');
+        contents.forEach(el => el.classList.add('hidden'));
+
+        // Deactivate all tab buttons styles
+        const tabs = document.querySelectorAll('.srv-tab');
+        tabs.forEach(tab => {
+            tab.classList.remove('active-tab', 'bg-surface-bright', 'dark:bg-surface-container-low', 'border-b-4', 'border-secondary', 'font-extrabold');
+        });
+
+        // Show selected content
+        const activeContent = document.getElementById(`srv-content-${tabId}`);
+        if (activeContent) activeContent.classList.remove('hidden');
+
+        // Style current active tab
+        const activeTab = document.getElementById(`srv-tab-${tabId}`);
+        if (activeTab) {
+            activeTab.classList.add('active-tab', 'bg-surface-bright', 'dark:bg-surface-container-low', 'border-b-4', 'border-secondary', 'font-extrabold');
+        }
+    }
+
+    // Travel English Quiz Questions and Logic
+    const quizQuestions = [
+        {
+            question: "Вы стоите у выхода на посадку, и диктор объявляет: \"Flight 101 is now boarding at Gate 4\". Что это значит?",
+            options: [
+                "Рейс 101 задерживается у выхода №4.",
+                "Пассажиров рейса 101 просят пройти на посадку к выходу №4.",
+                "Рейс 101 только что приземлился на полосу №4.",
+                "Посадка на рейс 101 уже завершена."
+            ],
+            correct: 1,
+            hint: "\"Boarding\" означает непосредственную посадку пассажиров на борт самолета."
+        },
+        {
+            question: "При заселении в отель администратор спрашивает: \"Could I have your voucher and a security deposit?\". Что от вас ожидают?",
+            options: [
+                "Показать бронь отеля и оставить залог (картой или наличными).",
+                "Предъявить паспорт и сразу оплатить завтраки за все дни.",
+                "Написать отзыв об отеле в обмен на ключи от номера.",
+                "Сдать все ценные личные вещи в сейф на ресепшене."
+            ],
+            correct: 0,
+            hint: "\"Security deposit\" — это временный возвратный залог для обеспечения сохранности имущества отеля."
+        },
+        {
+            question: "Вы ищете дорогу, и прохожий говорит вам: \"Go straight on, then take the second left\". Каков ваш маршрут?",
+            options: [
+                "Идите прямо, а затем сразу поверните налево.",
+                "Идите прямо, а затем поверните налево на втором перекрестке.",
+                "Идите назад, а затем сверните направо через два дома.",
+                "Идите прямо и просто перейдите на левую сторону этой же улицы."
+            ],
+            correct: 1,
+            hint: "\"Take the second left\" буквально означает повернуть налево на втором по счету повороте."
+        },
+        {
+            question: "Какая фраза наиболее вежлива и естественна для заказа кофе в зарубежной кофейне?",
+            options: [
+                "I want a cappuccino.",
+                "Give me a cappuccino, please.",
+                "I'd like a cappuccino, please.",
+                "Cappuccino!"
+            ],
+            correct: 2,
+            hint: "Конструкция \"I'd like\" (сокращение от I would like) является эталоном вежливой просьбы в английском языке."
+        },
+        {
+            question: "У стойки \"Lost & Found\" в аэропорту вас просят: \"Please fill out this baggage claim form\". Какое действие требуется совершить?",
+            options: [
+                "Показать багажную наклейку со своего посадочного талона.",
+                "Заполнить бланк заявления об утере или повреждении багажа.",
+                "Оплатить перевес багажа на месте.",
+                "Пройти в зону ручного досмотра подозрительных грузов."
+            ],
+            correct: 1,
+            hint: "\"Baggage claim form\" заполняется при потере личных вещей для инициации официального розыска багажа авиакомпанией."
+        }
+    ];
+
+    let currentQuestionIndex = 0;
+    let score = 0;
+    let selectedOptionIndex = null;
+
+    function initQuiz() {
+        currentQuestionIndex = 0;
+        score = 0;
+        renderQuestion();
+    }
+
+    function renderQuestion() {
+        const progress = document.getElementById('quiz-progress');
+        const content = document.getElementById('quiz-content');
+        
+        if (currentQuestionIndex >= quizQuestions.length) {
+            showResults();
+            return;
+        }
+
+        const q = quizQuestions[currentQuestionIndex];
+        selectedOptionIndex = null;
+
+        // Update progress bar width
+        progress.style.width = `${(currentQuestionIndex / quizQuestions.length) * 100}%`;
+
+        let optionsHtml = q.options.map((opt, idx) => `
+            <button onclick="handleOptionClick(${idx})" id="opt-${idx}" class="quiz-btn text-left p-4 border-2 border-outline-variant hover:border-secondary hover:bg-secondary/5 transition-all flex items-center justify-between w-full rounded bg-white dark:bg-transparent">
+                <span class="pr-4">${opt}</span>
+                <span id="opt-icon-${idx}" class="material-symbols-outlined opacity-0 transition-opacity flex-shrink-0"></span>
+            </button>
+        `).join('');
+
+        content.innerHTML = `
+            <div class="space-y-6">
+                <div class="flex justify-between items-center">
+                    <span class="text-xs uppercase font-bold text-secondary tracking-wider">Вопрос ${currentQuestionIndex + 1} из ${quizQuestions.length}</span>
+                    <button onclick="showHint()" class="text-xs flex items-center gap-1 text-primary hover:text-secondary underline transition-colors">
+                        <span class="material-symbols-outlined text-sm">help_outline</span> Нужна подсказка?
+                    </button>
+                </div>
+                <h4 class="font-headline-lg text-lg md:text-xl text-primary leading-snug">${q.question}</h4>
+                <div id="hint-box" class="hidden bg-tertiary-container text-on-tertiary-container p-4 rounded text-sm border-l-4 border-tertiary font-annotation-sm animate-fade-in">
+                    💡 <strong>Подсказка:</strong> ${q.hint}
+                </div>
+                <div class="grid grid-cols-1 gap-3">
+                    ${optionsHtml}
+                </div>
+                <div id="quiz-action-container" class="pt-4 flex justify-end hidden">
+                    <button onclick="nextQuestion()" class="bg-secondary text-on-secondary px-8 py-3 hover:bg-on-secondary-container transition-all font-bold shadow-md flex items-center gap-2">
+                        <span>Дальше</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
+    function showHint() {
+        const hintBox = document.getElementById('hint-box');
+        if (hintBox) hintBox.classList.toggle('hidden');
+    }
+
+    function handleOptionClick(idx) {
+        if (selectedOptionIndex !== null) return; // Ignore multiple clicks
+        
+        selectedOptionIndex = idx;
+        const q = quizQuestions[currentQuestionIndex];
+        const isCorrect = idx === q.correct;
+
+        if (isCorrect) score++;
+
+        // Highlight correct/incorrect answers instantly
+        q.options.forEach((_, optIdx) => {
+            const btn = document.getElementById(`opt-${optIdx}`);
+            const icon = document.getElementById(`opt-icon-${optIdx}`);
+            
+            btn.removeAttribute('onclick');
+            btn.classList.remove('hover:border-secondary', 'hover:bg-secondary/5');
+
+            if (optIdx === q.correct) {
+                btn.classList.add('border-emerald-500', 'bg-emerald-50', 'dark:bg-emerald-950/20', 'text-emerald-900', 'dark:text-emerald-100');
+                if (icon) {
+                    icon.innerText = 'check_circle';
+                    icon.classList.add('text-emerald-600', 'opacity-100');
+                }
+            } else if (optIdx === idx && !isCorrect) {
+                btn.classList.add('border-error', 'bg-error-container', 'dark:bg-red-950/20', 'text-error', 'dark:text-red-100');
+                if (icon) {
+                    icon.innerText = 'cancel';
+                    icon.classList.add('text-error', 'opacity-100');
+                }
+            } else {
+                btn.classList.add('opacity-50');
+            }
+        });
+
+        // Reveal transition control
+        document.getElementById('quiz-action-container').classList.remove('hidden');
+    }
+
+    function nextQuestion() {
+        currentQuestionIndex++;
+        renderQuestion();
+    }
+
+    function showResults() {
+        const progress = document.getElementById('quiz-progress');
+        const content = document.getElementById('quiz-content');
+        progress.style.width = '100%';
+
+        let levelTitle = '';
+        let levelDesc = '';
+        let ratingStars = '';
+
+        if (score === 5) {
+            levelTitle = "Senior Traveler! 🌟";
+            levelDesc = "Потрясающий результат! Вы великолепно ориентируетесь во всех типичных ситуациях за границей. Свободный английский уже у вас в кармане. Наш лингвокоучинг поможет вам отточить беглость речи и произношение, чтобы общаться абсолютно свободно, как носитель!";
+            ratingStars = "⭐⭐⭐⭐⭐";
+        } else if (score >= 3) {
+            levelTitle = "Active Explorer! ✈️";
+            levelDesc = "Хороший базовый уровень! Вы без труда справитесь со стандартными задачами туриста. Однако в спонтанных диалогах с местными или нестандартных ситуациях языковой барьер все еще может напомнить о себе. Давайте укрепим ваши знания и уберем барьер навсегда!";
+            ratingStars = "⭐⭐⭐⭐";
+        } else {
+            levelTitle = "Survival Mode! 🎒";
+            levelDesc = "Самое время браться за языковую практику! Пока общаться в поездках может быть непросто, но не волнуйтесь — с нашей бережной коммуникативной методикой вы начнете преодолевать языковой страх и уверенно говорить уже через несколько занятий.";
+            ratingStars = "⭐⭐";
+        }
+
+        content.innerHTML = `
+            <div class="space-y-6 p-6 bg-secondary-container rounded border-2 border-dashed border-secondary text-center animate-fade-in">
+                <div class="flex flex-col items-center gap-2">
+                    <span class="text-4xl select-none">${ratingStars}</span>
+                    <h4 class="font-headline-lg text-2xl text-on-secondary-container mt-2">Ваш результат: ${score} из 5</h4>
+                    <p class="font-headline-lg text-lg text-secondary underline decoration-2">${levelTitle}</p>
+                </div>
+                <p class="font-body-md text-on-secondary-container max-w-lg mx-auto text-sm md:text-base leading-relaxed">
+                    ${levelDesc}
+                </p>
+                <div class="pt-4 border-t border-dashed border-secondary/30 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <button onclick="initQuiz()" class="text-sm font-bold text-secondary hover:underline flex items-center gap-1">
+                        <span class="material-symbols-outlined text-sm">restart_alt</span> Пройти тест заново
+                    </button>
+                    <button onclick="openConsultationModal()" class="bg-secondary text-on-secondary px-6 py-3 hover:bg-on-secondary-container transition-all text-sm font-bold shadow-md">
+                        Утвердить план на консультации →
+                    </button>
+                </div>
+            </div>
+        `;
+    }
+
+    // Modal Controls
+    function openConsultationModal() {
+        window.open('https://t.me/Oks_ptrvskaya?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E!', '_blank');
+    }
+
+    // Direct Social Messenger Registration and Boarding Pass trigger
+    function handleSocialRegister(platform) {
+        window.open('https://t.me/Oks_ptrvskaya?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E!', '_blank');
+        return;
+        // Legacy code below
+        const passengerName = 'БУДУЩИЙ СПИКЕР';
+
+        document.getElementById('ticket-passenger').innerText = passengerName;
+        
+        const today = new Date();
+        const options = { year: 'numeric', month: 'short', day: 'numeric' };
+        document.getElementById('ticket-date').innerText = today.toLocaleDateString('ru-RU', options).toUpperCase();
+
+        const row = Math.floor(Math.random() * 20) + 1;
+        const seats = ['A', 'C', 'D', 'F'];
+        const seatLetter = seats[Math.floor(Math.random() * seats.length)];
+        const isWindow = (seatLetter === 'A' || seatLetter === 'F') ? '(У ОКНА)' : '(У ПРОХОДА)';
+        document.getElementById('ticket-seat').innerText = `${row.toString().padStart(2, '0')}${seatLetter} ${isWindow}`;
+
+        const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+        let code = '';
+        for (let i = 0; i < 6; i++) {
+            code += chars.charAt(Math.floor(Math.random() * chars.length));
+        }
+        document.getElementById('ticket-booking-code').innerText = code;
+
+        document.getElementById('booking-stage-form').classList.add('hidden');
+        document.getElementById('booking-stage-ticket').classList.remove('hidden');
+
+        let contactUrl = "";
+        if (platform === 'WhatsApp') {
+            contactUrl = "https://wa.me/79098114922?text=" + encodeURIComponent("Здравствуйте, Оксана! Я прошел ваш тест по английскому и хочу записаться на бесплатную 15-минутную консультацию.");
+        } else {
+            contactUrl = "https://t.me/Oksana_Petrovskaya"; 
+        }
+
+        setTimeout(() => {
+            window.open(contactUrl, '_blank');
+        }, 1300);
+    }
+
+    function toggleTicketModal(show) {
+        const modal = document.getElementById('ticket-modal');
+        if (!modal) return;
+        if (show) {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        } else {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    }
+
+    // Initialize initial tab state on load
+    window.addEventListener('DOMContentLoaded', () => {
+        switchServiceTab(1);
+        initQuiz();
+    });
+
+    // Entrance Animation for Polaroid elements
+    window.addEventListener('load', () => {
+        const collageElements = document.querySelectorAll('.polaroid-frame');
+        collageElements.forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = `translateY(30px) rotate(${index % 2 === 0 ? 5 : -5}deg)`;
+            el.style.transition = 'all 1s ease-out';
+            el.style.transitionDelay = `${index * 0.2}s`;
+            
+            setTimeout(() => {
+                el.style.opacity = '1';
+                el.style.transform = `translateY(0) rotate(${index % 2 === 0 ? 5 : -5}deg)`;
+            }, 100);
+        });
+    });
+</script>
+
+<!-- Модальное окно Обо мне -->
+<div id="about-modal" class="hidden fixed inset-0 z-[999] flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="absolute inset-0 bg-black/50 backdrop-blur-sm"></div>
+    <div class="relative bg-white dark:bg-surface-bright max-w-lg w-full shadow-2xl polaroid-frame overflow-hidden" style="max-height:90vh;overflow-y:auto;">
+        <!-- Шапка -->
+        <div class="bg-secondary text-white px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-tertiary-fixed text-3xl" style="font-variation-settings:'FILL' 1">person</span>
+                <div>
+                    <h3 class="font-headline-lg text-xl">Оксана — немного обо мне</h3>
+                    <p class="text-sm opacity-80 font-annotation-sm">Тренер. Путешественник. Человек.</p>
+                </div>
+            </div>
+            <button onclick="document.getElementById('about-modal').classList.add('hidden')" class="w-8 h-8 flex items-center justify-center hover:bg-white/20 rounded transition-colors">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <!-- Контент -->
+        <div class="p-6 space-y-4">
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">emoji_events</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">В 2014 году — <strong class="text-on-surface">международный волонтёр на Олимпийских играх в Сочи</strong>: работала с представителями национальных и международных спортивных комитетов.</p>
+            </div>
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">pets</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">Заядлая собачница 🐕 5 лет назад подобрала больного шарпея — стала собачьим волонтёром. Спасаю своего от болячек и помогаю другим.</p>
+            </div>
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">fitness_center</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">Спорт и <strong class="text-on-surface">активная позиция в жизни</strong> — обязательная программа. Замужем, дочь живёт в Питере.</p>
+            </div>
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">travel_explore</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">Хобби: <strong class="text-on-surface">путешествия (10+ стран)</strong> и преподавание — от большой любви. Лёгкая в общении, позитивная, с юмором и сарказмом 😁 Трудоголик!</p>
+            </div>
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">group</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">За годы в профессии — не только опыт, но и <strong class="text-on-surface">люди, которые стали частью жизни</strong>. Многие ученики остались хорошими приятелями.</p>
+            </div>
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-tertiary mt-0.5 flex-shrink-0" style="font-variation-settings:'FILL' 1">child_care</span>
+                <p class="font-annotation-sm text-on-surface-variant text-sm leading-relaxed">Последний проект — <strong class="text-on-surface">частный детский ясли-сад</strong>. Не про английский, но очень интересный этап в жизни!</p>
+            </div>
+        </div>
+        <div class="pb-2"></div>
+    </div>
+</div>
+
+</body>
+</html>
